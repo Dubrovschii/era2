@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* SEMANTIC COLORS */
+  --core-background: #0e0c0c;
+  --core-foreground: #f7eee8;
+  --card-card: #141110;
+  --primary-primary: #e95220;
+  --primary-primary-foreground: #ffffff;
+  --secondary-secondary: #1a1514;
+  --muted-muted-foreground: #8c7f78;
+  --accent-accent: #2a221e;
+  --accent-accent-foreground: #ff743d;
+  --destructive-destructive: #ff5f57;
+  --form-border: #2d2420;
+  --form-input: #2d2420;
+
+  /* ERA2 RAW PALETTE */
+  --era-bg: #0e0b0a;
+  --era-bg1: #141110;
+  --era-bg2: #1a1614;
+  --era-bg3: #221c19;
+  --era-line: #2a221e;
+  --era-fg: #f6efe9;
+  --era-fg-dim: #c8beb6;
+  --era-fg-mute: #8a7f78;
+  --era-fg-low: #5a504a;
+  --era-accent: #e85420;
+  --era-accent2: #ff7a3d;
+  --era-accent-soft: #3a1a0a;
+  --era-accent-hi: #ffb27a;
+  --era-succes: #34d399;
+
+  /* STATUS COLORS */
+  --status-queued-bg: rgba(138, 127, 120, 0.12);
+  --status-queued-fg: #8a7f78;
+  --status-queued-border: rgba(138, 127, 120, 0.22);
+
+  --status-running-bg: rgba(232, 84, 32, 0.12);
+  --status-running-fg: #e85420;
+  --status-running-border: rgba(232, 84, 32, 0.28);
+
+  --status-done-bg: rgba(52, 199, 89, 0.1);
+  --status-done-fg: #34c759;
+  --status-done-border: rgba(52, 199, 89, 0.22);
+
+  --status-failed-bg: rgba(255, 95, 87, 0.1);
+  --status-failed-fg: #ff5f57;
+  --status-failed-border: rgba(255, 95, 87, 0.22);
+
+  --status-canceled-bg: rgba(90, 80, 74, 0.12);
+  --status-canceled-fg: #5a504a;
+  --status-canceled-border: rgba(90, 80, 74, 0.22);
+
+  /* TYPOGRAPHY */
+  --h1-size: 72px;
+  --h1-line: 98%;
+  --h1-letter: -0.035em;
+  --h2-size: 48px;
+  --h2-line: 102%;
+  --h2-letter: -0.03em;
+  --h3-size: 24px;
+  --h3-line: 120%;
+  --h3-letter: -0.015em;
+  --h4-size: 20px;
+  --h4-line: 130%;
+  --h4-letter: -0.01em;
+  --body-base-size: 16px;
+  --body-small-size: 14px;
+  --label-size: 11px;
+  --mono-base-size: 14px;
+  --status-queued-bg: rgba(120, 110, 100, 0.1);
+  --status-queued-fg: #6a5f58;
+  --status-queued-border: rgba(120, 110, 100, 0.2);
+
+  --status-running-bg: rgba(232, 84, 32, 0.1);
+  --status-running-fg: #c43a10;
+  --status-running-border: rgba(232, 84, 32, 0.25);
+
+  --status-done-bg: rgba(34, 160, 60, 0.1);
+  --status-done-fg: #1a7a32;
+  --status-done-border: rgba(34, 160, 60, 0.22);
+
+  --status-failed-bg: rgba(200, 60, 50, 0.1);
+  --status-failed-fg: #c03030;
+  --status-failed-border: rgba(200, 60, 50, 0.22);
+
+  --status-canceled-bg: rgba(100, 90, 80, 0.1);
+  --status-canceled-fg: #7a6f68;
+  --status-canceled-border: rgba(100, 90, 80, 0.2);
+}
+.dark {
+  --core-background: #0e0c0c;
+  --core-foreground: #f7eee8;
+}
+.light {
+  --era-fg: #8d8b89;
+  --era-bg1: #ebebeb;
+  --era-bg2: #ebebeb;
+  --core-foreground: #f7eee8;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--era-bg);
+  color: var(--era-fg);
+}
+
+body {
+  font-family: Geist, Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font {
+  font-family: Geist, Inter, sans-serif;
+}
+.font-mono {
+  font-family: 'Geist Mono', 'Courier New', monospace;
+}
+
+.container {
+  max-width: 1120px;
+  width: 100%;
+}
+
+.container-tablet {
+  max-width: 704px;
+  width: 100%;
+}
+.container-mob {
+  max-width: 358px;
+  width: 100%;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--era-line);
+  border-radius: 99px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
